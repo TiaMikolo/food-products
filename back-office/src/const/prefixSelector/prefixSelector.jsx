@@ -1,0 +1,10 @@
+import { Form, Select } from 'antd'
+import selectStyle from './prefixSelector.css'
+
+const prefixSelector = (
+  <Form.Item name="prefix" noStyle>
+    <Select style={selectStyle} options={[{ label: '+261', value: '+261' }]} />
+  </Form.Item>
+)
+
+export default prefixSelector

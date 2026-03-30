@@ -5,7 +5,6 @@ export const useStyles = createUseStyles(() => ({
     display: 'flex',
     flexDirection: 'row',
     gap: '10px',
-    width: '246px',
     alignItems: 'center',
     padding: '7px 8px',
     borderRadius: '10px',

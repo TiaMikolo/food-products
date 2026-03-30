@@ -10,7 +10,6 @@ export const useStyles = createUseStyles(() => ({
     border: '1px solid #E8ECF0',
     marginBottom: '8px',
     cursor: 'pointer',
-    width: '217px',
     height: '48px',
     '&:hover': {
       background: '#F5F7FA',

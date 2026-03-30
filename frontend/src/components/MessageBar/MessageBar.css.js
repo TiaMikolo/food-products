@@ -39,6 +39,7 @@ export const useStyles = createUseStyles(() => ({
     justifyContent: 'center',
     color: 'white',
     fontSize: '13px',
+    flexShrink: 0,
     '&:hover': {
       cursor: 'pointer',
     },

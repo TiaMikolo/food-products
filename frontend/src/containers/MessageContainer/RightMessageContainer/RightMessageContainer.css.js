@@ -1,4 +1,5 @@
 import { createUseStyles } from 'react-jss'
+import { mobile, tablet } from '../../../utils/responsive'
 
 export const useStyles = createUseStyles(() => ({
   root: {
@@ -7,6 +8,13 @@ export const useStyles = createUseStyles(() => ({
     borderLeft: '1px solid #E8ECF0',
     display: 'flex',
     flexDirection: 'column',
+    flexShrink: 0,
+    [tablet]: {
+      width: '220px',
+    },
+    [mobile]: {
+      width: '100%',
+    },
   },
   titleContainer: {
     display: 'flex',

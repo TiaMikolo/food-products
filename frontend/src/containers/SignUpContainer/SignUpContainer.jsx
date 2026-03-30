@@ -1,6 +1,6 @@
 import { Form, Flex } from 'antd'
 import layout from '../../const/layout/layout'
-import { flexSTyleSignUp, signUpContainerStyle } from './signUpContainer.css'
+import { flexSTyleSignUp, signUpContainerStyle } from './SignUpContainer.css'
 import CustomButton from '../../components/CustomButton/CustomButton'
 import CustomInput from '../../components/CustomInput/CustomInput'
 import { initialUser } from '../../const/user/user'

@@ -22,7 +22,7 @@ createRoot(document.getElementById('root')).render(
     <Routes>
       {/* <Route path="/" element={<Generic text="Notifications" icon="🔔 " />} /> */}
       {/* <Route path="/" element={<EditButton content="✏️" />} /> */}
-      <Route path="/Message" element={<MessagePage />} />
+      <Route path="/message" element={<MessagePage />} />
       {/* <Route path="/" element={<IconButton icon="📞" />} /> */}
       {/* <Route path="/" element={<AddButton content="＋ Ajouter" />} /> */}
       {/* <Route

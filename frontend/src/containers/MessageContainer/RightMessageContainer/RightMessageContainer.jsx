@@ -114,7 +114,7 @@ const RightMessageContainer = () => {
             member={room.member}
             message={room.message}
             number={room.number}
-            haveBadge={room.number !== undefined}
+            haveBadge={room.number}
             onClick={() => onClickRoomCard(room)}
           />
         ))}

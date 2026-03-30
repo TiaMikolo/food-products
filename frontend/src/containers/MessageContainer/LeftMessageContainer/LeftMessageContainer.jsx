@@ -81,7 +81,7 @@ const LeftMessageContainer = () => {
               orange={user.color === 'orange'}
               orangeGray={user.color === 'orangeGray'}
               green={user.color === 'green'}
-              haveBadge={user.number == undefined}
+              haveBadge={!user.number}
             />
           ))}
           <div className={classes.line}></div>

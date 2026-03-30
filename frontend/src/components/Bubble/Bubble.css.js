@@ -1,4 +1,5 @@
 import { createUseStyles } from 'react-jss'
+import { mobile, tablet } from '../../utils/responsive'
 
 export const useStyles = createUseStyles(() => ({
   bubble: {
@@ -7,6 +8,13 @@ export const useStyles = createUseStyles(() => ({
     lineHeight: 1.5,
     maxWidth: '290px',
     fontFamily: 'DM Sans, sans-serif',
+    width: 'fit-content',
+    [mobile]: {
+      maxWidth: '210px',
+    },
+    [tablet]: {
+      maxWidth: '159px',
+    },
   },
   bubbleMe: {
     background: '#1677FF',
