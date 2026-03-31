@@ -6,8 +6,9 @@ import UserRole from '../../../components/UserRole/UserRole'
 import { useStyles } from './ChatMessageContainer.css'
 import { data, idMe, recipientId, senderId } from './data'
 import Bubble from '../../../components/Bubble/Bubble'
+import classNames from 'classnames'
 
-const ChatMessageContainer = () => {
+const ChatMessageContainer = ({ classChatContainer }) => {
   const classes = useStyles()
 
   const [messages, setMessages] = useState(data)
@@ -49,7 +50,7 @@ const ChatMessageContainer = () => {
   }
 
   return (
-    <div className={classes.root}>
+    <div className={classNames(classes.root, classChatContainer)}>
       <div className={classes.chatHead}>
         <AvatarSegmented
           user="Mikolo A."

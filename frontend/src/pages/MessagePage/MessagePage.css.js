@@ -6,4 +6,7 @@ export const useStyles = createUseStyles(() => ({
     height: '100vh',
     overflow: 'hidden',
   },
+  chatContainer: {
+    height: 'calc(100vh - 53px)',
+  },
 }))
